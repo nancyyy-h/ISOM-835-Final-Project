@@ -1,6 +1,5 @@
 # Proactive Telecom Customer Churn Prediction
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/phuchoang/telco-churn-prediction/blob/main/PhucHoang_milestone3.ipynb)
 
 > **Predicting 30-day subscriber cancellation risk at the start of each monthly billing cycle so retention teams can intervene proactively before customers call to cancel.**
 
